@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+                          http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+
+    <group name="Settings">
+
+        <entry name="ActiveOpacity" type="Double">
+            <label>Active window opacity</label>
+            <default>0.95</default>
+        </entry>
+
+        <entry name="InactiveOpacity" type="Double">
+            <label>Inactive window opacity</label>
+            <default>0.85</default>
+        </entry>
+
+        <entry name="Default" type="Bool">
+            <label>Whether the opacity settings are the default, i.e. enabled initially</label>
+            <default>true</default>
+        </entry>
+
+    </group>
+</kcfg>

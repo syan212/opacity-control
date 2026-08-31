@@ -1,0 +1,20 @@
+{
+    "KPlugin": {
+        "Name": "Opacity Control",
+        "Description": "Toggle different opacity for both active and inactive windows",
+        "Icon": "preferences-desktop-theme",
+        "Id": "opacity-control",
+        "Version": "1.0",
+        "License": "MIT",
+        "Authors": [
+            {
+                "Name": "Siqi Yan",
+                "Email": "syan235711@proton.me"
+            }
+        ]
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js",
+    "X-KDE-ConfigModule": "kwin/effects/configs/kcm_kwin4_genericscripted",
+    "KPackageStructure": "KWin/Script"
+}
